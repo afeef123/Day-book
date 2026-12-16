@@ -2,6 +2,8 @@
 
 **Every payment counts.**
 
+**[Download Android APK](https://github.com/afeef123/Day-book/releases/download/android-preview/DayBook-Android.apk)** · Android preview
+
 Day Book is an offline Android ledger for daily customer collections. Record what each customer owes, log payments as they come in, and see the balance at a glance.
 
 ## What you can do
@@ -12,6 +14,6 @@ Day Book is an offline Android ledger for daily customer collections. Record wha
 
 ## Android build
 
-Open [GitHub Actions](https://github.com/afeef123/Day-book/actions/workflows/build-apk.yml), select a successful run, and download **DayBook-APK** from **Artifacts**. Sign in to GitHub to download the ZIP, then extract `app-debug.apk`.
+The download above is a debug APK published as an [Android preview](https://github.com/afeef123/Day-book/releases/tag/android-preview). The build workflow and its artifacts are available in [GitHub Actions](https://github.com/afeef123/Day-book/actions/workflows/build-apk.yml).
 
 The project source is packaged in [`daily_collect_github_apk.zip`](./daily_collect_github_apk.zip).
