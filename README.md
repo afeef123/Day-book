@@ -6,6 +6,12 @@
 
 Day Book is an offline Android ledger for daily customer collections. Record what each customer owes, log payments as they come in, and see the balance at a glance.
 
+## App screenshot
+
+<img src="./day-book-ui.png" width="360" alt="Day Book dashboard showing received payments, pending balances, and three sample customer entries">
+
+*Dashboard shown with sample entries.*
+
 ## What you can do
 
 - Track customer dues and record full or partial payments. If a customer owes ₹5,000 and pays ₹1,000, Day Book shows a ₹4,000 balance.
