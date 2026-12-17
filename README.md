@@ -2,24 +2,34 @@
 
 **Every payment counts.**
 
-**[Download Android APK](https://github.com/afeef123/Day-book/releases/download/android-preview/DayBook-Android.apk)** · Android preview
+An offline-first Android ledger for daily customer collections. Keep customer dues, partial payments and balances clear in one simple place.
 
-Day Book is an offline Android ledger for daily customer collections. Record what each customer owes, log payments as they come in, and see the balance at a glance.
+[![Android build](https://github.com/afeef123/Day-book/actions/workflows/build-apk.yml/badge.svg)](https://github.com/afeef123/Day-book/actions/workflows/build-apk.yml)
 
-## App screenshots
+## Download
 
-| Collections dashboard | Account statement |
+[Download the Android preview APK](https://github.com/afeef123/Day-book/releases/download/android-preview/DayBook-Android.apk)
+
+*This is a preview APK for Android. The project is not presented as a Play Store release.*
+
+## Screenshots
+
+| Collections dashboard | Customer account statement |
 | --- | --- |
-| <img src="./day-book-dashboard.webp" width="300" alt="Day Book collections dashboard on Android"> | <img src="./day-book-account-statement.webp" width="300" alt="Day Book account statement preview and sharing options on Android"> |
+| <img src="./day-book-dashboard.webp" width="340" alt="Day Book collections dashboard showing received and pending amounts"> | <img src="./day-book-account-statement.webp" width="340" alt="Day Book account statement with share and save actions"> |
 
-## What you can do
+## Keep collections clear
 
-- Track customer dues and record full or partial payments. If a customer owes ₹5,000 and pays ₹1,000, Day Book shows a ₹4,000 balance.
-- Review daily, weekly, and monthly collections, including cash and UPI or bank totals.
-- Export a collection summary as a PDF.
+- **Track customer dues:** See the original amount, payments received and remaining balance.
+- **Record partial payments:** For example, a ₹5,000 due with ₹1,000 received shows ₹4,000 remaining.
+- **Review reports:** View daily, weekly and monthly collection totals, including cash and UPI or bank payments.
+- **Share summaries:** Export a collection summary as a PDF.
 
-## Android build
+## Install
 
-The download above is a debug APK published as an [Android preview](https://github.com/afeef123/Day-book/releases/tag/android-preview). The build workflow and its artifacts are available in [GitHub Actions](https://github.com/afeef123/Day-book/actions/workflows/build-apk.yml).
+1. Download the APK on your Android device.
+2. Open the downloaded file and approve Android's install prompt if asked.
 
-The project source is packaged in [`daily_collect_github_apk.zip`](./daily_collect_github_apk.zip).
+## Build and source
+
+The Flutter project is packaged in [daily_collect_github_apk.zip](./daily_collect_github_apk.zip). See the [Android build workflow](https://github.com/afeef123/Day-book/actions/workflows/build-apk.yml) and the [preview release notes](https://github.com/afeef123/Day-book/releases/tag/android-preview).
