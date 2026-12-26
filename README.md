@@ -1,14 +1,18 @@
+<div align="center">
+
 # Day Book
 
+**Track customer dues and collections offline on Android.**
+
+Partial payments · Collection reports · PDF statements
+
+[![Download Android preview APK](https://img.shields.io/badge/Download_APK-Android_Preview-087D83?style=for-the-badge&logo=android&logoColor=white)](https://github.com/afeef123/Day-book/releases/download/android-preview/DayBook-Android.apk)
+
+[Release notes](https://github.com/afeef123/Day-book/releases/tag/android-preview) · [Report a bug](https://github.com/afeef123/Day-book/issues/new)
+
+</div>
+
 Record customer payments offline on Android. See how much came in today, what each customer still owes and which payments appear on a statement.
-
-[![Android build](https://github.com/afeef123/Day-book/actions/workflows/build-apk.yml/badge.svg)](https://github.com/afeef123/Day-book/actions/workflows/build-apk.yml)
-
-## Download
-
-[Download the Android preview APK](https://github.com/afeef123/Day-book/releases/download/android-preview/DayBook-Android.apk)
-
-Preview build for Android devices.
 
 ## Screenshots
 
